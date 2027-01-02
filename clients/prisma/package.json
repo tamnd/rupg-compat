@@ -6,7 +6,7 @@
     "@prisma/adapter-pg": "7.10.0",
     "@prisma/client": "7.10.0",
     "pg": "8.23.1",
-    "prisma": "7.10.0"
+    "prisma": "8.0.2"
   },
   "overrides": {
     "mysql2": "3.23.1",
